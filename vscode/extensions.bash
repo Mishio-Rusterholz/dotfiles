@@ -41,7 +41,7 @@ code --install-extension mechatroner.rainbow-csv
 code --install-extension redhat.vscode-yaml
 
 #### TOML
-code --install-extension tamasfe.even-better-toml
+code --install-extension tombi-toml.tombi
 
 #### PDF
 code --install-extension tomoki1207.pdf
